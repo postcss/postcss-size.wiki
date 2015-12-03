@@ -1,0 +1,1 @@
+There is a [proposal](http://discourse.wicg.io/t/1160) to standardize the `size` property on CSS-itself level.
